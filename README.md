@@ -1,6 +1,6 @@
 # Jonathan Armentor
 
-I build integrations and AI agents, and I deploy them into real customer environments. For five years I've done that at a web agency in Lafayette, Louisiana: scoping with clients, building, shipping to production and supporting what I ship. I studied fine arts (BFA, printmaking), so I look for the way around a problem as often as the way through it.
+I build integrations and AI agents for clients. For five years I've done that at a web agency in Lafayette, Louisiana. Most of my work starts with a client pointing out a problem in their workflow, and I scope it, build it, ship it and support it in production. I studied printmaking, which means planning several steps ahead, and I bring the same habit to engineering: get the whole problem in view, then pick the approach.
 
 ## What I'm working on
 
